@@ -1,1 +1,1 @@
-Welcome to the techUP_study wiki!
+techUP GitHub
